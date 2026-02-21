@@ -192,17 +192,3 @@ npm start
 
 ---
 
-## Key Spring Boot Concepts Used
-
-| Python (FastAPI) Concept | Java (Spring Boot) Equivalent |
-|--------------------------|-------------------------------|
-| `@app.get()` / `@app.post()` | `@GetMapping` / `@PostMapping` |
-| `HashModel` (redis-om) | `@RedisHash` + `CrudRepository` |
-| `CORSMiddleware` | `@CrossOrigin(origins = "*")` |
-| `BackgroundTasks` | `@Async` + `ThreadPoolTaskExecutor` |
-| `time.sleep()` in thread | `Thread.sleep()` in `@Async` method |
-| `redis.xadd()` | `redisTemplate.opsForStream().add()` |
-| `redis.xreadgroup()` | `redisTemplate.opsForStream().read()` |
-| `redis.xgroup_create()` | `redisTemplate.opsForStream().createGroup()` |
-| `@PostConstruct` equivalent | `@PostConstruct` (same!) |
-| `while True + time.sleep(1)` | `@Scheduled(fixedDelay = 1000)` |
